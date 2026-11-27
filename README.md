@@ -4,7 +4,7 @@ Projet du module *Big Data et IA avec Spark et Hadoop* Vanacker Louis - M2 IA - 
 
 Flux complet : **Kafka** (transactions) → **Spark Streaming** → **HDFS** (Parquet) → **MongoDB** (graphe) → **Gephi**
 → **Spark MLlib** (modèle de détection) → **scoring en temps réel** des nouvelles transactions
-→ **Agent IA Llama 3** qui réagit à chaque fraude détectée (explication + email client).
+→ **Agent IA Llama 3.2** qui réagit à chaque fraude détectée (explication + email client).
 
 ## Contenu
 
